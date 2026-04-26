@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>図書館検索</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>📚 図書館検索</h1>
+      <p>都道府県・市区町村から近くの図書館を探せます</p>
+    </header>
+    <main>
+      <form id="search-form">
+        <div class="form-row">
+          <select id="pref" required>
+            <option value="">都道府県を選択</option>
+          </select>
+          <input type="text" id="city" placeholder="市区町村（任意）">
+          <button type="submit">検索</button>
+        </div>
+      </form>
+      <div id="status"></div>
+      <div id="results"></div>
+    </main>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
